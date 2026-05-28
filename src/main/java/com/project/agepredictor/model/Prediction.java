@@ -16,11 +16,11 @@ import java.awt.*;
 @SuperBuilder
 @Table(name = "predictions")
 public class Prediction extends BaseEntity{
-    @Column(name = "predicted_age", nullable = false)
+    @Column(name = "predicted_age")
     private Integer predictedAge;
-    @Column(name = "confidence", nullable = false)
+    @Column(name = "confidence")
     private Double confidence;
-    @Column(name = "processing_time", nullable = false)
+    @Column(name = "processing_time")
     private Long processingTime;
     @Column(name = "prediction_status", nullable = false)
     @Enumerated(EnumType.STRING)
