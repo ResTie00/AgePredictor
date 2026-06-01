@@ -3,7 +3,6 @@ package com.project.agepredictor.mappers;
 
 import com.project.agepredictor.dto.UserRequestDTO;
 import com.project.agepredictor.dto.UserResponseDTO;
-import com.project.agepredictor.dto.UserUpdateDTO;
 import com.project.agepredictor.model.User;
 import org.mapstruct.Mapper;
 import org.mapstruct.MappingTarget;
@@ -13,5 +12,5 @@ import org.mapstruct.NullValuePropertyMappingStrategy;
 public interface UserMapper {
     UserResponseDTO toResponseDTO(User user);
     User toEntity(UserRequestDTO requestDTO);
-    void updateEntity(UserUpdateDTO updateDTO, @MappingTarget User user);
+    void updateEntity(UserRequestDTO updateDTO, @MappingTarget User user);
 }

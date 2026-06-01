@@ -20,11 +20,11 @@ import lombok.experimental.SuperBuilder;
 public class Image extends BaseEntity {
     @Column(name = "file_name", nullable = false)
     private String fileName;
-    @Column(name = "file_path", nullable = false)
-    private String filePath;
     @Column(name = "file_size", nullable = false)
     private Long fileSize;
     @Column(name = "content_type", nullable = false)
     private String contentType;
+    @Column(name = "storage_key", nullable = false)
+    private String storageKey;
 
 }
