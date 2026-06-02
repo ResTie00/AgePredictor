@@ -1,33 +1,96 @@
+########################################
+# Java / Spring Boot
+########################################
+
 HELP.md
 target/
+build/
 .mvn/wrapper/maven-wrapper.jar
+
 !**/src/main/**/target/
 !**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
 
-### STS ###
-.apt_generated
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse / STS
 .classpath
 .factorypath
 .project
 .settings
 .springBeans
 .sts4-cache
+.apt_generated
 
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-
-### NetBeans ###
+# NetBeans
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
 /.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
 
-### VS Code ###
+# VS Code
 .vscode/
+
+########################################
+# Python (ml service)
+########################################
+
+ml-python/venv/
+ml-python/.venv/
+ml-python/__pycache__/
+ml-python/*.pyc
+ml-python/*.pyo
+ml-python/*.pyd
+ml-python/.pytest_cache/
+ml-python/.mypy_cache/
+ml-python/.env
+ml-python/build/
+ml-python/dist/
+ml-python/*.egg-info/
+
+########################################
+# Python general
+########################################
+
+__pycache__/
+*.py[cod]
+
+########################################
+# OS files
+########################################
+
+.DS_Store
+Thumbs.db
+
+########################################
+# Logs
+########################################
+
+*.log
+
+########################################
+# Environment / secrets
+########################################
+
+.env
+.env.local
+.env.*.local
+
+########################################
+# Docker (if you add later)
+########################################
+
+docker-compose.override.yml
+
+########################################
+# IDE global
+########################################
+
+*.swp
+*.swo
