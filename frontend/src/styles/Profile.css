@@ -1,0 +1,121 @@
+/* Profile Page Styles */
+.profile-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 40px;
+  color: white;
+}
+
+.profile-header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.profile-card {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  margin-bottom: 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.info-section h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-item .label {
+  font-weight: 600;
+  color: #666;
+}
+
+.info-item .value {
+  color: #333;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+}
+
+.profile-form h2 {
+  font-size: 20px;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+.profile-form .form-group {
+  margin-bottom: 20px;
+}
+
+.profile-form button {
+  width: 100%;
+}
+
+/* Danger Zone */
+.danger-zone {
+  background: #ffebee;
+  border: 2px solid #ffcdd2;
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+}
+
+.danger-zone h2 {
+  color: #c62828;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.danger-zone p {
+  color: #d32f2f;
+  margin-bottom: 20px;
+}
+
+.danger-zone .btn-danger {
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .profile-card {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 24px;
+  }
+
+  .profile-header h1 {
+    font-size: 28px;
+  }
+
+  .info-item {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .info-item .label {
+    margin-bottom: 4px;
+  }
+
+  .danger-zone {
+    padding: 20px;
+  }
+}
+
