@@ -11,7 +11,7 @@ import java.util.Optional;
 public interface ImageRepository extends JpaRepository<Image, Long> {
     Optional<Image> findByFileName(String filename);
 
-    Page<Image> findAllPage(Pageable pageable);
+    Page<Image> findAll(Pageable pageable);
 
     List<Image> findByContentType(String contentType);
 

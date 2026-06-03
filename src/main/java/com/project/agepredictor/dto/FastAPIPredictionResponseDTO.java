@@ -12,7 +12,7 @@ import lombok.Setter;
 @AllArgsConstructor
 @Builder
 public class FastAPIPredictionResponseDTO {
-    @JsonProperty("predicted_age")
+    @JsonProperty("predictedAge")
     private Integer predictedAge;
 
     private Double confidence;

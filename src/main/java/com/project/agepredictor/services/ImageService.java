@@ -55,7 +55,7 @@ public class ImageService {
     }
 
     public Page<ImageResponseDTO> getAllImages(Pageable pageable) {
-        return imageRepository.findAllPage(pageable).map(imageMapper::toResponseDTO);
+        return imageRepository.findAll(pageable).map(imageMapper::toResponseDTO);
     }
 
     public Optional<ImageResponseDTO> findByFileName(String filename) {

@@ -1,7 +1,5 @@
 package com.project.agepredictor.repo;
 
-import com.project.agepredictor.dto.PredictionRequestDTO;
-import com.project.agepredictor.dto.PredictionResponseDTO;
 import com.project.agepredictor.enums.PredictionStatus;
 import com.project.agepredictor.model.Prediction;
 import org.springframework.data.jpa.repository.JpaRepository;
@@ -18,6 +16,9 @@ public interface PredictionRepository extends JpaRepository<Prediction, Long> {
     List<Prediction> findByUserIdAndPredictionStatusOrderByCreatedAtDesc(Long userId, PredictionStatus predictionStatus);
 
     boolean existsById(Long id);
+
+    @Query("select p from Prediction p join fetch p.image where p.id = :id")
+    Optional<Prediction> findByIdWithImage(Long id);
 
     boolean existsPredictionByUserIdAndImageId(Long userId, Long imageId);
 
